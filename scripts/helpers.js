@@ -118,7 +118,7 @@ function isLetter(c) {
 
 function isVowel(c) {
     var lower = c.toLowerCase();
-    return letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u';
+    return lower == 'a' || lower == 'e' || lower == 'i' || lower == 'o' || lower == 'u';
 }
 
 function isHexColor(code) {
