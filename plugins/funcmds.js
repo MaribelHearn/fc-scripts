@@ -28,7 +28,7 @@ function pokeBallImage(src, ball) {
     var authImage = require("scripts/base64.js").auth;
     if (helpers.isAndroidOrWeb(src)) {
         mapping = {"poke": "USER", "great": "MOD", "ultra": "ADMIN", "master": "OWNER"};
-        return authImage[mapping[ball]];
+        return "<img src='http://fc.maribelhearn.com/sprites/" + mapping[ball] + "Available.png'>";
     }
     mapping = {"poke": "u", "great": "m", "ultra": "a", "master": "o"};
     return "<img src='Themes/Classic/client/" + mapping[ball] + "Available.png'>";
