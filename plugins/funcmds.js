@@ -46,7 +46,7 @@ function toStatusNumber(status) {
 
 function statusImage(src, status) {
     if (helpers.isAndroidOrWeb(src)) {
-        return STATUS[status.toUpperCase()];
+        return "<img src='http://fc.maribelhearn.com/sprites/battle_status" + toStatusNumber(status) + ".png'>";
     }
     return "<img src='Themes/Classic/status/battle_status" + toStatusNumber(status) + ".png'>";
 }
