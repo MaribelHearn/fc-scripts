@@ -766,33 +766,33 @@ function authimage(src, authlevel) {
     var authImage = require("scripts/base64.js").auth;
     if (isAndroidOrWeb(src)) {
         return ({
-            11: authImage.BATTLING_OWNER,
-            10: authImage.BATTLING_ADMIN,
-            9: authImage.BATTLING_MOD,
-            8: authImage.BATTLING_USER,
-            7: authImage.IDLE_OWNER,
-            6: authImage.IDLE_ADMIN,
-            5: authImage.IDLE_MOD,
-            4: authImage.IDLE_USER,
-            3: authImage.OWNER,
-            2: authImage.ADMIN,
-            1: authImage.MOD,
-            0: authImage.USER
-        }[authlevel] || authImage.IDLE_USER);
+            11: "<img src='http://fc.maribelhearn.com/sprites/oBattle.png'>",
+            10: "<img src='http://fc.maribelhearn.com/sprites/aBattle.png'>",
+            9: "<img src='http://fc.maribelhearn.com/sprites/mBattle.png'>",
+            8: "<img src='http://fc.maribelhearn.com/sprites/uBattle.png'>",
+            7: "<img src='http://fc.maribelhearn.com/sprites/oAway.png'>",
+            6: "<img src='http://fc.maribelhearn.com/sprites/aAway.png'>",
+            5: "<img src='http://fc.maribelhearn.com/sprites/mAway.png'>",
+            4: "<img src='http://fc.maribelhearn.com/sprites/uAway.png'>",
+            3: "<img src='http://fc.maribelhearn.com/sprites/oAvailable.png'>",
+            2: "<img src='http://fc.maribelhearn.com/sprites/aAvailable.png'>",
+            1: "<img src='http://fc.maribelhearn.com/sprites/mAvailable.png'>",
+            0: "<img src='http://fc.maribelhearn.com/sprites/uAvailable.png'>",
+        }[authlevel] || "<img src='http://fc.maribelhearn.com/sprites/uAway.png'>");
     }
     return ({
-    11: "<img src='Themes/Classic/client/oBattle.png'>",
-    10: "<img src='Themes/Classic/client/aBattle.png'>",
-    9: "<img src='Themes/Classic/client/mBattle.png'>",
-    8: "<img src='Themes/Classic/client/uBattle.png'>",
-    7: "<img src='Themes/Classic/client/oAway.png'>",
-    6: "<img src='Themes/Classic/client/aAway.png'>",
-    5: "<img src='Themes/Classic/client/mAway.png'>",
-    4: "<img src='Themes/Classic/client/uAway.png'>",
-    3: "<img src='Themes/Classic/client/oAvailable.png'>",
-    2: "<img src='Themes/Classic/client/aAvailable.png'>",
-    1: "<img src='Themes/Classic/client/mAvailable.png'>",
-    0: "<img src='Themes/Classic/client/uAvailable.png'>",
+        11: "<img src='Themes/Classic/client/oBattle.png'>",
+        10: "<img src='Themes/Classic/client/aBattle.png'>",
+        9: "<img src='Themes/Classic/client/mBattle.png'>",
+        8: "<img src='Themes/Classic/client/uBattle.png'>",
+        7: "<img src='Themes/Classic/client/oAway.png'>",
+        6: "<img src='Themes/Classic/client/aAway.png'>",
+        5: "<img src='Themes/Classic/client/mAway.png'>",
+        4: "<img src='Themes/Classic/client/uAway.png'>",
+        3: "<img src='Themes/Classic/client/oAvailable.png'>",
+        2: "<img src='Themes/Classic/client/aAvailable.png'>",
+        1: "<img src='Themes/Classic/client/mAvailable.png'>",
+        0: "<img src='Themes/Classic/client/uAvailable.png'>",
     }[authlevel] || "<img src='Themes/Classic/client/uAway.png'>");
 }
 
